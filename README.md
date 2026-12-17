@@ -98,12 +98,8 @@ be opened without leaving the site.
 
 ## Deploy
 
-Already published with GitHub Pages from the `master` branch root: pushing
-to `master` redeploys. Any other static host works too:
-
-```bash
-npx vercel --prod
-```
+Published with GitHub Pages from the `master` branch root: pushing to
+`master` redeploys.
 
 ## Credits
 
