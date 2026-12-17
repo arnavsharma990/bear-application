@@ -9,8 +9,9 @@ deps.dev material, and the upstream issues and pull requests.
 Live: **https://arnavsharma990.github.io/bear-application/**
 Repository: **https://github.com/arnavsharma990/bear-application**
 
-The original PDF lives at `assets/bear-application.pdf`. It carries a
-**“View letter on the web”** link in its header row pointing at this site.
+The letter PDF lives at `assets/bear-application.pdf`: a two-page designed
+version in the same warm palette as this site, carrying a
+**“View letter on the web”** link in its header row.
 
 ## Run locally
 
@@ -44,7 +45,7 @@ for the relative PDF and dashboard links.
   sample-size planning from pilot variance.
 - **4. Availability, Commitment & What Comes After** — availability facts
   and the five commitments after the term.
-- **Original PDF** — available from the header, hero, sign-off and footer.
+- **Letter PDF** — available from the header, hero, sign-off and footer.
 
 Every link from the PDF is reproduced. Additional links in the margin notes
 point at the supporting files in `arnavsharma990/bear-inherited-risk-pipeline`,
@@ -72,7 +73,7 @@ index.html                     the letter, margin notes and links
 styles.css                     all styling (tokens at the top)
 app.js                         nav, progress, reveals (progressive enhancement)
 assets/
-  bear-application.pdf         the letter (with the web link in the header row)
+  bear-application.pdf         the two-page letter (with the web link in its header)
   bear-head.png                official BEAR head logo (from ossf/wg-bear)
   favicon.png                  small favicon
   bear-site-preview.jpg        preview of the proposed BEAR WG website
