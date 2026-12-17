@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arnav Sharma · BEAR: Measuring Inherited Supply Chain Risk — LFX Mentorship, Winter 2027</title>
+  <meta name="description" content="Application for the OpenSSF BEAR mentorship, Measuring Inherited Supply Chain Risk — the letter from the PDF, with margin notes linking every claim to its issue, pull request and dataset.">
+  <meta name="theme-color" content="#f8f4ed">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arnavsharma990.github.io/bear-application/">
+  <meta property="og:title" content="Arnav Sharma · BEAR: Measuring Inherited Supply Chain Risk">
+  <meta property="og:description" content="LFX Mentorship, Winter 2027. The BEAR application letter, annotated and linked: the website, the bearpipe prototype, the twelve-week plan.">
+  <meta property="og:image" content="https://arnavsharma990.github.io/bear-application/assets/bear-site-preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://arnavsharma990.github.io/bear-application/">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="assets/bear-head.png" alt="" width="512" height="512">
+        <span class="brand-text">
+          <span class="brand-name">BEAR application</span>
+          <span class="brand-sub">Arnav Sharma · LFX Mentorship, Winter 2027</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Sections of the application">
+        <ul class="nav-links">
+          <li><a href="#motivation">Motivation</a></li>
+          <li><a href="#contributions">Contributions</a></li>
+          <li><a href="#plan">Plan</a></li>
+          <li><a href="#availability">Availability</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-small btn-outline header-pdf" href="assets/bear-application.pdf" target="_blank" rel="noreferrer">Original PDF</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- Hero: the letter's opening, with the working group's motto beside it -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">OpenSSF BEAR Working Group · LFX Mentorship, Winter 2027</p>
+          <h1 id="hero-title">
+            <span class="h1-kicker">Application for BEAR:</span>
+            Measuring <em>Inherited</em><br class="br-wide"> Supply Chain Risk
+          </h1>
+          <p class="byline"><span>Arnav Sharma</span><span>github.com/arnavsharma990</span><span>2006arnavsharma@gmail.com</span></p>
+
+          <div class="letter hero-letter">
+            <span class="letter-tag">From the letter</span>
+            <p>Dear Ejiro and Sal,</p>
+            <p>I am applying for the Winter 2027 BEAR mentorship. I have read the working group's charter, roadmap, program documentation and the research it builds on. The motive is clear: Scorecard shows how a project looks after itself, not what it inherits. BEAR exists to measure that second thing honestly, in public, and in a form maintainers can act on.</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn" href="assets/bear-application.pdf" target="_blank" rel="noreferrer">Read the original PDF</a>
+            <a class="btn btn-ghost" href="#motivation">Walk through the letter <span aria-hidden="true">&darr;</span></a>
+          </div>
+
+          <ul class="letter-links" aria-label="Links from the letter">
+            <li class="letter-links__label" aria-hidden="true">In the letter</li>
+            <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline" target="_blank" rel="noreferrer">Prototype repository</a></li>
+            <li><a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">BEAR site PR #90</a></li>
+            <li><a href="https://drive.google.com/file/d/10prhYvUBSLWLsYCV8reVkiflQaU5cwTk/view" target="_blank" rel="noreferrer">Walkthrough video</a></li>
+            <li><a href="https://github.com/arnavsharma990" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/arnavsharma990" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:2006arnavsharma@gmail.com">Email</a></li>
+          </ul>
+        </div>
+
+        <section class="motto" aria-labelledby="motto-title">
+          <div class="motto-head">
+            <img class="motto-logo" src="assets/bear-head.png" alt="BEAR Working Group bear logo" width="512" height="512">
+            <div>
+              <p class="motto-kicker">The working group&rsquo;s name is its mandate</p>
+              <p class="motto-title" id="motto-title">BEAR</p>
+            </div>
+          </div>
+          <ul class="motto-list">
+            <li>
+              <span class="motto-letter" aria-hidden="true">B</span>
+              <div>
+                <p class="motto-word">Belonging</p>
+                <p>Spaces where people feel welcomed, valued, and safe to show up as themselves.</p>
+              </div>
+            </li>
+            <li>
+              <span class="motto-letter" aria-hidden="true">E</span>
+              <div>
+                <p class="motto-word">Empowerment</p>
+                <p>Sharing skills, mentorship, and opportunities to grow into confident contributors and leaders.</p>
+              </div>
+            </li>
+            <li>
+              <span class="motto-letter" aria-hidden="true">A</span>
+              <div>
+                <p class="motto-word">Allyship</p>
+                <p>Active support for one another &mdash; using our platforms and privileges to open doors.</p>
+              </div>
+            </li>
+            <li>
+              <span class="motto-letter" aria-hidden="true">R</span>
+              <div>
+                <p class="motto-word">Representation</p>
+                <p>Championing visibility and participation for underrepresented people across open source cybersecurity.</p>
+              </div>
+            </li>
+          </ul>
+          <p class="motto-foot">
+            &ldquo;Everyone deserves a fair chance to be part of the cybersecurity team.&rdquo;
+            <a class="text-link" href="https://github.com/ossf/wg-bear/blob/main/CHARTER.md" target="_blank" rel="noreferrer">Read the charter <span aria-hidden="true">&rarr;</span></a>
+          </p>
+        </section>
+      </div>
+    </section>
+
+    <section class="at-glance" aria-label="The application at a glance">
+      <div class="wrap glance-grid">
+        <div class="glance">
+          <span class="glance-num">13</span>
+          <span class="glance-label">linked issues &amp; pull requests</span>
+        </div>
+        <div class="glance">
+          <span class="glance-num">3</span>
+          <span class="glance-label">questions the project asks</span>
+        </div>
+        <div class="glance">
+          <span class="glance-num">8</span>
+          <span class="glance-label">documented case studies in the pilot</span>
+        </div>
+        <div class="glance">
+          <span class="glance-num">12</span>
+          <span class="glance-label">weeks planned, 18 Jan &ndash; 9 Apr 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Motivation -->
+    <section class="section" id="motivation" aria-labelledby="motivation-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Section one</p>
+          <h2 id="motivation-title"><span class="sec-num">1.</span> Motivation &amp; Understanding of BEAR</h2>
+        </header>
+
+        <div class="letter">
+          <span class="letter-tag">From the letter</span>
+          <p>The three questions separate hygiene from inheritance: which checks fail most by ecosystem, how often well-scored projects resolve weak packages, and whether many rely on the same few weak packages. The five design questions are where the project is won or lost, and what I want to learn: how to define and defend a sampling frame, choose thresholds, handle missing data without flattering the result, decide how deep to walk, and report weakness so it directs help rather than blame. On your advice I read Baltes &amp; Ralph (2022) and Nagappan, Zimmermann &amp; Bird (FSE 2013); my phase-two design applies them through a dated frame, ecosystem strata, recorded inclusion probabilities, root-level clustering and a pre-registered analysis. The pilot's 34% is a case-study result, not an ecosystem rate.</p>
+        </div>
+
+        <div class="notes-head">
+          <span>Margin notes</span>
+          <span class="notes-head__hint">Every claim linked to its source</span>
+        </div>
+
+        <h3 class="notes-title">The three questions that separate hygiene from inheritance</h3>
+        <p class="notes-lede">The brief asks three questions. <code>bearpipe</code> already has an explicit output for each one.</p>
+
+        <div class="qgrid">
+          <article class="qcard">
+            <span class="qcard-num" aria-hidden="true">01</span>
+            <h4>Common security gaps</h4>
+            <p class="qcard-question">Which OpenSSF Scorecard checks fail most, and does it differ by ecosystem?</p>
+            <p class="qcard-where">Where the pipeline answers it</p>
+            <ul class="qcard-links">
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/check_prevalence.csv" target="_blank" rel="noreferrer">check_prevalence.csv</a></li>
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/check_prevalence_by_ecosystem.csv" target="_blank" rel="noreferrer">check_prevalence_by_ecosystem.csv</a></li>
+              <li><a href="assets/pilot-dashboard.html" target="_blank" rel="noreferrer">Dashboard &middot; Overview</a></li>
+            </ul>
+          </article>
+
+          <article class="qcard">
+            <span class="qcard-num" aria-hidden="true">02</span>
+            <h4>Hidden dependency risk</h4>
+            <p class="qcard-question">How often do well-scored projects depend on weak or vulnerable packages?</p>
+            <p class="qcard-where">Where the pipeline answers it</p>
+            <ul class="qcard-links">
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/summary.json" target="_blank" rel="noreferrer">summary.json</a></li>
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/roots.csv" target="_blank" rel="noreferrer">roots.csv</a></li>
+              <li><a href="assets/pilot-dashboard.html" target="_blank" rel="noreferrer">Dashboard &middot; Overview &amp; Dependency explorer</a></li>
+            </ul>
+          </article>
+
+          <article class="qcard">
+            <span class="qcard-num" aria-hidden="true">03</span>
+            <h4>Shared weak points</h4>
+            <p class="qcard-question">Do many projects rely on the same few weak packages?</p>
+            <p class="qcard-where">Where the pipeline answers it</p>
+            <ul class="qcard-links">
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/shared_packages.csv" target="_blank" rel="noreferrer">shared_packages.csv</a></li>
+              <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/concentration.csv" target="_blank" rel="noreferrer">concentration.csv</a></li>
+              <li><a href="assets/pilot-dashboard.html" target="_blank" rel="noreferrer">Dashboard &middot; Shared risk</a></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="panel" aria-labelledby="design-title">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Where the project is won or lost</p>
+              <h3 id="design-title">The five design questions, and the stance already taken</h3>
+            </div>
+            <p class="panel-aside">The pilot already has a position on each one. The mentorship is where they get settled with the working group and <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/bear-mapping.md" target="_blank" rel="noreferrer">written into the method</a>.</p>
+          </div>
+
+          <ol class="design-list">
+            <li class="design-item">
+              <span class="design-num" aria-hidden="true">01</span>
+              <div>
+                <h4>Sampling frame</h4>
+                <p class="design-lead">How to define the population, and defend it, before drawing a sample.</p>
+                <p class="design-stance"><span class="stance-label">In the pilot</span> A deterministic hash sample over a curated pool &mdash; reproducible and ecosystem-balanced, but not a documented frame, so it cannot support design-based inference. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/phase-two.md" target="_blank" rel="noreferrer">Phase-two design</a></p>
+              </div>
+            </li>
+            <li class="design-item">
+              <span class="design-num" aria-hidden="true">02</span>
+              <div>
+                <h4>Thresholds</h4>
+                <p class="design-lead">Choose the cut-off for &ldquo;weak&rdquo; &mdash; and show how much the answer moves when it changes.</p>
+                <p class="design-stance"><span class="stance-label">In the pilot</span> Overall score with a 5.0 low cut-off and a 7.0 good-root cut-off; raw scores kept; a sensitivity grid from 3.0 to 8.0. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/threshold_sensitivity.csv" target="_blank" rel="noreferrer">threshold_sensitivity.csv</a></p>
+              </div>
+            </li>
+            <li class="design-item">
+              <span class="design-num" aria-hidden="true">03</span>
+              <div>
+                <h4>Missing data</h4>
+                <p class="design-lead">Handle unknowns without flattering the result.</p>
+                <p class="design-stance"><span class="stance-label">In the pilot</span> Unknown is never zero and never passing. Four reasons are recorded per package, and coverage is reported before rates. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/missing_data.csv" target="_blank" rel="noreferrer">missing_data.csv</a></p>
+              </div>
+            </li>
+            <li class="design-item">
+              <span class="design-num" aria-hidden="true">04</span>
+              <div>
+                <h4>Depth</h4>
+                <p class="design-lead">Decide how deep to walk the resolved graph, and be honest when you stop.</p>
+                <p class="design-stance"><span class="stance-label">In the pilot</span> Breadth-first shortest path with <code>max_depth: 6</code> and <code>max_nodes_per_root: 250</code>; any cap that changes the result sets <code>truncated: true</code>. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/config/pilot-2026-12.json" target="_blank" rel="noreferrer">Pilot config</a></p>
+              </div>
+            </li>
+            <li class="design-item">
+              <span class="design-num" aria-hidden="true">05</span>
+              <div>
+                <h4>Fair reporting</h4>
+                <p class="design-lead">Report weakness so it directs help to maintainers, not blame.</p>
+                <p class="design-stance"><span class="stance-label">In the pilot</span> Repository-level denominators, no guessed source repositories, no new vulnerability disclosure, and maintainer-facing framing. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/bear-mapping.md" target="_blank" rel="noreferrer">Mapping to the brief</a></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <h3 class="notes-title">The research it builds on</h3>
+        <div class="reading-grid">
+          <article class="reading">
+            <p class="reading-tag">Empirical Software Engineering &middot; 2022</p>
+            <h4>Baltes &amp; Ralph (2022)</h4>
+            <p class="reading-title">&ldquo;Sampling in Software Engineering Research: A Critical Review and Guidelines&rdquo;</p>
+            <p>The practical guide for choosing and defending a sample &mdash; the reason phase two starts from a dated frame, ecosystem strata and recorded inclusion probabilities.</p>
+            <a class="text-link" href="https://doi.org/10.1007/s10664-021-10072-8" target="_blank" rel="noreferrer">Read via DOI <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="reading">
+            <p class="reading-tag">FSE &middot; 2013</p>
+            <h4>Nagappan, Zimmermann &amp; Bird (2013)</h4>
+            <p class="reading-title">&ldquo;Diversity in Software Engineering Research&rdquo;</p>
+            <p>A method for measuring how representative a sample actually is &mdash; behind the ecosystem strata, root-level clustering and the power analysis before any between-ecosystem claim.</p>
+            <a class="text-link" href="https://doi.org/10.1145/2491411.2491415" target="_blank" rel="noreferrer">Read via DOI <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+
+        <div class="callout" role="note" aria-label="A caveat stated in the letter">
+          <p class="callout-kicker">A caveat, stated in the letter</p>
+          <p class="callout-quote">The pilot's 34% is a case-study result, not an ecosystem rate.</p>
+          <p>Eight roots were chosen to exercise the pipeline, not to represent an ecosystem. The prototype's <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/pilot-writeup.md" target="_blank" rel="noreferrer">case-study write-up</a> records the claim ladder &mdash; what the data supports, and what needs a probability sample. <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/phase-two.md" target="_blank" rel="noreferrer">Phase two</a> is the design that changes it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Contributions -->
+    <section class="section section--tint" id="contributions" aria-labelledby="contributions-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Section two</p>
+          <h2 id="contributions-title"><span class="sec-num">2.</span> Contributions &amp; Evidence of Execution</h2>
+        </header>
+
+        <div class="letter">
+          <span class="letter-tag">From the letter</span>
+          <p><strong>BEAR website (<a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">ossf/wg-bear#90</a>).</strong> I designed and opened a static, dependency-free site for the working group, closing <a href="https://github.com/ossf/wg-bear/issues/89" target="_blank" rel="noreferrer">#89</a>. It carries the project's motives into public view: values, mission and vision, programs, roadmap, core team, and ways to get involved. It uses the official BEAR logo and palette, is responsive and keyboard accessible, respects <code>prefers-reduced-motion</code>, and deploys on GitHub Pages without a build step. The point is reach: measurement only changes behaviour if people can find it, understand it and join it.</p>
+
+          <p><strong>Prototype (<a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline" target="_blank" rel="noreferrer">bearpipe</a>).</strong> A reproducible pipeline that joins deps.dev resolved graphs, Scorecard and OSV across npm, PyPI, Maven and Cargo, with Syft and GUAC for artifact-level validation and an explicit output for each of the three questions. In the committed eight-root pilot, 59 of 172 dependency observations carried a low score or public advisory, 42 sat at depth two or deeper, 6 of 8 roots inherited weakness, and 2 of the 3 roots scoring 7.0+ still inherited weakness. Unknown was never treated as passing: 33 observations carry an explicit reason. Seventeen weak versions appeared under two or more roots, and the top ten account for nearly 60% of shared weak exposures. A Syft CycloneDX scan of Flask matched 7/7 packages, and the export loaded into GUAC v1.1.0 with 7/7 packages and 8/8 edges. The run reproduces byte-for-byte offline and has 50+ tests; the code, dataset and dashboard are public, with a <a href="https://drive.google.com/file/d/10prhYvUBSLWLsYCV8reVkiflQaU5cwTk/view" target="_blank" rel="noreferrer">visual walkthrough</a>.</p>
+
+          <p><strong>Track record.</strong> In Apache NuttX I found it consumes ~50% more CI than any other Apache project and risks losing CI access, so I started a multi-project effort to move builds into contributor forks and mirror results upstream (<a href="https://github.com/apache/nuttx/issues/23406" target="_blank" rel="noreferrer">#23406</a>). I also reported two memory-safety defects with root-cause analysis: a use-after-free in the MTD configuration path (<a href="https://github.com/apache/nuttx/issues/20166" target="_blank" rel="noreferrer">#20166</a>) and a fetch-watchdog UAF when close() races an armed poll timer (<a href="https://github.com/apache/nuttx/issues/20145" target="_blank" rel="noreferrer">#20145</a>) &mdash; and proposed a compile-time read-only FAT (<a href="https://github.com/apache/nuttx/issues/21390" target="_blank" rel="noreferrer">#21390</a>). In llm4s I found a streamComplete path that threw RuntimeException instead of a typed error (<a href="https://github.com/llm4s/llm4s/issues/680" target="_blank" rel="noreferrer">#680</a>), row-by-row SQLite deletes that should be bulk (<a href="https://github.com/llm4s/llm4s/issues/577" target="_blank" rel="noreferrer">#577</a>), and missing CI coverage enforcement (<a href="https://github.com/llm4s/llm4s/issues/581" target="_blank" rel="noreferrer">#581</a>). In BOMHort I contributed deterministic TEA product identity (<a href="https://github.com/seebom-labs/BOMHort/pull/824" target="_blank" rel="noreferrer">#824</a>), overflow-safe MCP pagination and retries (<a href="https://github.com/seebom-labs/BOMHort/pull/825" target="_blank" rel="noreferrer">#825</a>), a Maven parent-POM license resolver (<a href="https://github.com/seebom-labs/BOMHort/pull/826" target="_blank" rel="noreferrer">#826</a>) and an upgrade planner (<a href="https://github.com/seebom-labs/BOMHort/pull/812" target="_blank" rel="noreferrer">#812</a>); in Zulip I contributed to a large Python codebase. I work mainly in Python and Go.</p>
+        </div>
+
+        <div class="notes-head">
+          <span>Margin notes</span>
+          <span class="notes-head__hint">Three pieces of evidence, in detail</span>
+        </div>
+
+        <!-- 2a. BEAR website -->
+        <article class="work" aria-labelledby="website-title">
+          <header class="work-head">
+            <div>
+              <p class="eyebrow">Reach &middot; ossf/wg-bear</p>
+              <h3 id="website-title">The BEAR Working Group website</h3>
+            </div>
+            <ul class="tag-row" aria-label="Website references">
+              <li><a class="tag tag-link" href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">PR #90</a></li>
+              <li><a class="tag tag-link" href="https://github.com/ossf/wg-bear/issues/89" target="_blank" rel="noreferrer">Closes #89</a></li>
+              <li><span class="tag">Static &middot; no build step</span></li>
+            </ul>
+          </header>
+
+          <div class="work-split">
+            <figure class="shot">
+              <a href="assets/bear-site-preview.jpg" target="_blank" rel="noreferrer">
+                <img src="assets/bear-site-preview.jpg" alt="Preview of the proposed BEAR Working Group website: a warm paper landing page with the heading 'A cybersecurity community where everyone belongs', the BEAR bear illustration, and a marquee of Belonging, Empowerment, Allyship, Representation." width="1200" height="650" loading="lazy">
+              </a>
+              <figcaption>Preview from <a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">ossf/wg-bear#90</a>. The pull request adds a single <code>website/</code> folder to the working group repository.</figcaption>
+            </figure>
+
+            <div class="work-copy">
+              <p class="work-lede">Why a website belongs in a risk-measurement application: measurement only changes behaviour if people can find it, understand it, and join it.</p>
+              <ul class="checks">
+                <li>Six sections: values, mission &amp; vision, programs, roadmap, core team, and ways to get involved</li>
+                <li>The official BEAR logo and the warm paper-and-honey palette</li>
+                <li>Responsive editorial layout, keyboard accessible, respects <code>prefers-reduced-motion</code></li>
+                <li>Deploys on GitHub Pages without a build step</li>
+                <li>Its own small test script, and no runtime dependencies</li>
+              </ul>
+              <p class="work-links">
+                <a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">Pull request #90</a>
+                <a href="https://github.com/ossf/wg-bear/issues/89" target="_blank" rel="noreferrer">Issue #89</a>
+                <a href="https://github.com/arnavsharma990/wg-bear/tree/website/bear-wg-site/website" target="_blank" rel="noreferrer">The website files</a>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2b. bearpipe prototype -->
+        <article class="work" aria-labelledby="prototype-title">
+          <header class="work-head">
+            <div>
+              <p class="eyebrow">Evidence &middot; bearpipe</p>
+              <h3 id="prototype-title">A reproducible pipeline and a public observatory</h3>
+            </div>
+            <ul class="tag-row" aria-label="Prototype traits">
+              <li><span class="tag">Python 3.10+</span></li>
+              <li><span class="tag">Stdlib-only pipeline</span></li>
+              <li><span class="tag">50+ tests</span></li>
+              <li><span class="tag">Byte-for-byte reproducible</span></li>
+            </ul>
+          </header>
+
+          <p class="work-lede work-lede--wide">A pipeline that joins deps.dev resolved graphs, OpenSSF Scorecard and OSV advisories across npm, PyPI, Maven and Cargo, with Syft and GUAC for artifact-level validation &mdash; and an explicit output for each of the three questions.</p>
+
+          <dl class="stat-grid">
+            <div class="stat">
+              <dt>59 <span>of 172</span></dt>
+              <dd>dependency observations carried a low score or public advisory <span class="stat-note">34.3% of the pilot's observations</span></dd>
+            </div>
+            <div class="stat">
+              <dt>42</dt>
+              <dd>weak observations sat at depth two or deeper</dd>
+            </div>
+            <div class="stat">
+              <dt>6 <span>of 8</span></dt>
+              <dd>roots inherited at least one weak dependency <span class="stat-note">5 of 8 hid weakness below direct dependencies</span></dd>
+            </div>
+            <div class="stat">
+              <dt>2 <span>of 3</span></dt>
+              <dd>roots scoring 7.0+ still inherited weakness</dd>
+            </div>
+            <div class="stat">
+              <dt>33</dt>
+              <dd>observations had no overall score, never treated as passing <span class="stat-note">19.2% &mdash; each carries an explicit reason</span></dd>
+            </div>
+            <div class="stat">
+              <dt>17</dt>
+              <dd>weak package versions appeared under two or more roots <span class="stat-note">the top ten account for nearly 60% of shared weak exposures</span></dd>
+            </div>
+            <div class="stat">
+              <dt>7/7</dt>
+              <dd>Flask packages matched by a Syft CycloneDX scan <span class="stat-note">no expected dependency missing</span></dd>
+            </div>
+            <div class="stat">
+              <dt>7/7 <span>&middot;</span> 8/8</dt>
+              <dd>packages and edges loaded into GUAC v1.1.0</dd>
+            </div>
+          </dl>
+
+          <div class="flow" role="img" aria-label="Pipeline flow: deps.dev resolved graphs, OpenSSF Scorecard and OSV advisories across npm, PyPI, Maven and Cargo feed bearpipe analyze, which writes summary JSON, CSV tables, a report and a self-contained dashboard. Syft CycloneDX SBOMs are compared with the registry graph and exported to GUAC.">
+            <div class="flow-col">
+              <p class="flow-label">Collect</p>
+              <ul>
+                <li>deps.dev resolved graphs</li>
+                <li>OpenSSF Scorecard</li>
+                <li>OSV advisories</li>
+                <li>npm &middot; PyPI &middot; Maven &middot; Cargo</li>
+              </ul>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+            <div class="flow-col">
+              <p class="flow-label">Analyse</p>
+              <ul>
+                <li>Observations, depth &amp; risk bands</li>
+                <li>Check prevalence with Wilson intervals</li>
+                <li>Missing-score reasons &amp; coverage</li>
+                <li>Threshold sensitivity 3.0&ndash;8.0</li>
+                <li>Shared-package concentration</li>
+              </ul>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">&rarr;</span>
+            <div class="flow-col">
+              <p class="flow-label">Publish</p>
+              <ul>
+                <li>summary.json &amp; 11 CSV tables</li>
+                <li>report.md &amp; report.html</li>
+                <li>Single-file dashboard</li>
+                <li>manifest.json with SHA-256 hashes</li>
+              </ul>
+            </div>
+          </div>
+          <p class="flow-aside"><span class="flow-aside-label">Artifact level</span> Syft CycloneDX SBOM &rarr; compare against one root &rarr; GUAC CycloneDX 1.5 export, verified with GUAC v1.1.0 (7/7 packages, 8/8 edges). The pipeline never merges the registry graph and the build SBOM silently; disagreement is reported as a signal.</p>
+
+          <div class="figure-grid">
+            <figure class="shot">
+              <a href="assets/pilot-overview.jpg" target="_blank" rel="noreferrer">
+                <img src="assets/pilot-overview.jpg" alt="Dashboard screenshot: the inherited-risk observatory overview with KPI cards, the inheritance gap scatter plot, failing checks with confidence intervals, risk by depth and threshold sensitivity charts." width="1200" height="1070" loading="lazy">
+              </a>
+              <figcaption><strong>Overview.</strong> The inheritance gap, failing checks with confidence intervals, risk by depth, score bands, threshold sensitivity, and missing-score reasons.</figcaption>
+            </figure>
+            <figure class="shot">
+              <a href="assets/pilot-explorer.jpg" target="_blank" rel="noreferrer">
+                <img src="assets/pilot-explorer.jpg" alt="Dashboard screenshot: the dependency explorer showing a radial blast-radius view of one root's dependency tree, with a side panel of checks and advisories for the selected package." width="1200" height="1070" loading="lazy">
+              </a>
+              <figcaption><strong>Dependency explorer.</strong> Filter one root's resolved tree and inspect its radial blast radius; selecting a node highlights the path and opens its checks and advisories.</figcaption>
+            </figure>
+          </div>
+
+          <div class="link-cards" aria-label="Prototype material">
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Prototype repository <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Code, committed pilot dataset, tests and configs</span>
+            </a>
+            <a class="link-card" href="assets/pilot-dashboard.html" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Open the dashboard <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">A live copy of the single-file observatory; works offline</span>
+            </a>
+            <a class="link-card" href="https://drive.google.com/file/d/10prhYvUBSLWLsYCV8reVkiflQaU5cwTk/view" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Walkthrough video <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">A visual tour of the pilot dashboard</span>
+            </a>
+            <a class="link-card" href="assets/report.html" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Generated pilot report <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Scope, the three questions, sensitivity, fairness</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/methods.md" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Method notes <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Unit of analysis, collection, scoring, metrics, sampling</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/pilot-writeup.md" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Case-study write-up <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Claim ladder, root criteria, what the pilot can and cannot say</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/phase-two.md" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Phase-two design <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Dated frame, strata, inclusion probabilities, pre-registration</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/bear-mapping.md" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Mapping to the brief <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Questions, deliverables, 12-week plan, open design questions</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/guac-syft.md" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Syft &amp; GUAC notes <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Artifact-level validation and what it adds</span>
+            </a>
+            <a class="link-card" href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/scripts/verify_reproducible.sh" target="_blank" rel="noreferrer">
+              <span class="link-card-title">Reproducibility script <span aria-hidden="true">&nearr;</span></span>
+              <span class="link-card-desc">Re-analyses the pilot offline; compares outputs byte-for-byte</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 2c. Track record -->
+        <h3 class="notes-title">Track record</h3>
+        <p class="notes-lede">Contributions outside the prototype, grouped by project. Every reference in the letter opens the issue or pull request.</p>
+
+        <div class="project-grid">
+          <article class="project">
+            <header class="project-head">
+              <h4>Apache NuttX</h4>
+              <span class="project-count">4 issues</span>
+            </header>
+            <p class="project-thread">CI cost and memory-safety findings, each with a root-cause analysis.</p>
+            <ul class="record">
+              <li>
+                <p class="record-title"><a href="https://github.com/apache/nuttx/issues/23406" target="_blank" rel="noreferrer">Adopt ASF fork-ci: run builds in contributor forks</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #23406</p>
+                <p class="record-note">Argues NuttX consumes ~50% more CI than any other Apache project and risks losing CI access, and proposes moving build-heavy work into contributor forks while mirroring results back upstream.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/apache/nuttx/issues/20166" target="_blank" rel="noreferrer">Use-after-free in the MTD configuration path</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #20166</p>
+                <p class="record-note">Root-cause analysis: <code>mtdconfig_unregister_by_path()</code> frees the device before <code>file_close()</code> closes the temporary file, in <code>drivers/mtd/mtd_config.c</code>.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/apache/nuttx/issues/20145" target="_blank" rel="noreferrer">Fetch-watchdog UAF when close() races an armed poll timer</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #20145</p>
+                <p class="record-note">In the sensor polling path, <code>sensor_fetch_expired()</code> can touch a freed <code>sensor_user_s</code> when <code>sensor_close()</code> runs while the fetch watchdog is still armed.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/apache/nuttx/issues/21390" target="_blank" rel="noreferrer">Compile-time read-only FAT configuration</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #21390</p>
+                <p class="record-note">Lets the linker drop FAT write-side code for applications that only read, reducing binary size.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <header class="project-head">
+              <h4>llm4s</h4>
+              <span class="project-count">3 issues</span>
+            </header>
+            <p class="project-thread">Error handling, data access and test coverage in an LLM application framework.</p>
+            <ul class="record">
+              <li>
+                <p class="record-title"><a href="https://github.com/llm4s/llm4s/issues/680" target="_blank" rel="noreferrer">Typed error from streamComplete instead of RuntimeException</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #680</p>
+                <p class="record-note">Streaming HTTP failures threw <code>RuntimeException</code> instead of returning a typed <code>Left(LLMError)</code> like the other provider clients, breaking the error-handling contract.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/llm4s/llm4s/issues/577" target="_blank" rel="noreferrer">SQLiteMemoryStore.deleteMatching: bulk instead of row-by-row</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #577</p>
+                <p class="record-note">The method recalled every matching row into JVM memory and issued one delete per row; the issue asks for a single bulk SQL delete.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/llm4s/llm4s/issues/581" target="_blank" rel="noreferrer">Use Codecov reports to identify missing coverage</a></p>
+                <p class="record-meta">Issue <span aria-hidden="true">&middot;</span> #581</p>
+                <p class="record-note">Turns coverage data into a programmatic map of uncovered files, functions and lines so contributors stop guessing where tests are needed most.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <header class="project-head">
+              <h4>BOMHort</h4>
+              <span class="project-count">4 pull requests</span>
+            </header>
+            <p class="project-thread">Supply-chain data quality, pagination, license resolution and remediation.</p>
+            <ul class="record">
+              <li>
+                <p class="record-title"><a href="https://github.com/seebom-labs/BOMHort/pull/824" target="_blank" rel="noreferrer">Derive TEA product metadata from the latest release</a></p>
+                <p class="record-meta">Pull request <span aria-hidden="true">&middot;</span> #824</p>
+                <p class="record-note">Deterministic TEA product identity: derives <code>parent</code>/<code>root_purl</code> from the project's latest release with a shared key and bounds catalogue-index refreshes.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/seebom-labs/BOMHort/pull/825" target="_blank" rel="noreferrer">Reject overflowing MCP pages and harden the REST edge</a></p>
+                <p class="record-meta">Pull request <span aria-hidden="true">&middot;</span> #825</p>
+                <p class="record-note">Fixes <code>uint64</code> overflow in MCP pagination, corrects the startup tool count, caps REST responses, and exercises retries with timeouts.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/seebom-labs/BOMHort/pull/826" target="_blank" rel="noreferrer">Resolve inherited Maven licenses through parent POMs</a></p>
+                <p class="record-meta">Pull request <span aria-hidden="true">&middot;</span> #826</p>
+                <p class="record-note">Walks the parent-POM chain from Maven Central (max 10 levels, cycle-guarded) to resolve licenses that deps.dev reports as none.</p>
+              </li>
+              <li>
+                <p class="record-title"><a href="https://github.com/seebom-labs/BOMHort/pull/812" target="_blank" rel="noreferrer">Add a pure upgrade planner for vulnerability findings</a></p>
+                <p class="record-meta">Pull request <span aria-hidden="true">&middot;</span> #812</p>
+                <p class="record-note">Stage 1 of the Upgrade Advisor: ranks upgrade options by evaluating OSV ranges against the installed version.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <header class="project-head">
+              <h4>Zulip</h4>
+              <span class="project-count">large Python codebase</span>
+            </header>
+            <p class="project-thread">Contributing inside a large, long-lived Python codebase.</p>
+            <ul class="record">
+              <li>
+                <p class="record-title"><a href="https://github.com/zulip/zulip" target="_blank" rel="noreferrer">Zulip</a></p>
+                <p class="record-meta">Open-source team chat <span aria-hidden="true">&middot;</span> Python</p>
+                <p class="record-note">Worked in Zulip's Python codebase &mdash; the letter's evidence of navigating a large existing project, alongside the focused findings above.</p>
+              </li>
+            </ul>
+            <p class="project-foot">I work mainly in Python and Go.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technical Approach & 12-Week Plan -->
+    <section class="section" id="plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Section three</p>
+          <h2 id="plan-title"><span class="sec-num">3.</span> Technical Approach &amp; 12-Week Plan</h2>
+        </header>
+
+        <div class="letter">
+          <span class="letter-tag">From the letter</span>
+          <p><strong>Weeks 1&ndash;2 &mdash; reproduce and agree.</strong> Re-run the pilot offline, review the earlier research with you, and settle the definitions that move headline numbers: unit of analysis, weak signal, threshold grid, missing-data rule, depth cap and public-naming policy.</p>
+          <p><strong>Weeks 3&ndash;4 &mdash; frame and pre-register.</strong> Build a dated frame from deps.dev or ecosyste.ms, stratified by ecosystem, with Criticality Score as an optional second stratifier, recorded inclusion probabilities and a hashed analysis plan. Add per-root Syft SBOM capture alongside the registry graph.</p>
+          <p><strong>Weeks 5&ndash;8 &mdash; collect, link, answer.</strong> Scorecard results and SBOMs for the sample and its dependencies by week 6 (26 February); load the data into GUAC and produce first answers to the three questions by week 8, reconciling registry graphs against built SBOMs and reporting disagreement between sources as a signal rather than hiding it.</p>
+          <p><strong>Weeks 9&ndash;12 &mdash; analyse, publish, present.</strong> Threshold sensitivity from 3.0 to 8.0, Wilson or cluster-robust intervals, shared-package concentration, a public dataset and dashboard; then the report, user guide and final presentation.</p>
+          <p>On scale I plan from pilot variance rather than guessing: about 100 roots for &plusmn;10 points and 385 for &plusmn;5 at design effect 1.0, rising toward 700 if clustering reaches 2.0, with a power analysis before any between-ecosystem claim. The pipeline already consumes a roots config; only the sampler changes.</p>
+        </div>
+
+        <div class="notes-head">
+          <span>Margin notes</span>
+          <span class="notes-head__hint">Four phases, four dates</span>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-when">
+              <span class="timeline-weeks">Weeks 1&ndash;2</span>
+              <span class="timeline-dates">18&ndash;31 January 2027</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Reproduce and agree</h3>
+              <p>Re-run the committed pilot offline, revisit the earlier research with the mentors, and settle every definition that moves a headline number: unit of analysis, weak signal, threshold grid, missing-data rule, depth cap, and the public-naming policy.</p>
+              <p class="timeline-links">
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/scripts/verify_reproducible.sh" target="_blank" rel="noreferrer">Reproducibility script</a>
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/methods.md" target="_blank" rel="noreferrer">Method notes</a>
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/config/pilot-2026-12.json" target="_blank" rel="noreferrer">Pilot config</a>
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-when">
+              <span class="timeline-weeks">Weeks 3&ndash;4</span>
+              <span class="timeline-dates">1&ndash;14 February 2027</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Frame and pre-register</h3>
+              <p>Build a dated frame from <a href="https://deps.dev" target="_blank" rel="noreferrer">deps.dev</a> or <a href="https://ecosyste.ms" target="_blank" rel="noreferrer">ecosyste.ms</a>, stratified by ecosystem, with the <a href="https://github.com/ossf/criticality_score" target="_blank" rel="noreferrer">Criticality Score</a> as an optional second stratifier. Record inclusion probabilities, hash the analysis plan, and add per-root Syft SBOM capture alongside the registry graph.</p>
+              <p class="timeline-links">
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/phase-two.md" target="_blank" rel="noreferrer">Phase-two design</a>
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/guac-syft.md" target="_blank" rel="noreferrer">Syft &amp; GUAC notes</a>
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-when">
+              <span class="timeline-weeks">Weeks 5&ndash;8</span>
+              <span class="timeline-dates">15 February &ndash; 14 March 2027</span>
+              <span class="timeline-milepost">week 6: 26 February</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Collect, link, answer</h3>
+              <p>Scorecard results and SBOMs for the sample and its dependencies by week 6 (26 February). Load the data into <a href="https://github.com/guacsec/guac" target="_blank" rel="noreferrer">GUAC</a> and produce first answers to the three questions by week 8 &mdash; reconciling registry graphs against built SBOMs, and reporting disagreement between sources as a signal rather than hiding it.</p>
+              <p class="timeline-links">
+                <a href="assets/pilot-dashboard.html" target="_blank" rel="noreferrer">Pilot dashboard</a>
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/docs/guac-syft.md" target="_blank" rel="noreferrer">Syft &amp; GUAC notes</a>
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-when">
+              <span class="timeline-weeks">Weeks 9&ndash;12</span>
+              <span class="timeline-dates">15 March &ndash; 9 April 2027</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Analyse, publish, present</h3>
+              <p>Threshold sensitivity from 3.0 to 8.0, Wilson or cluster-robust intervals, shared-package concentration, a public dataset and dashboard &mdash; then the report, user guide and final presentation.</p>
+              <p class="timeline-links">
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/threshold_sensitivity.csv" target="_blank" rel="noreferrer">Threshold sensitivity</a>
+                <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/data/pilot/tables/concentration.csv" target="_blank" rel="noreferrer">Concentration table</a>
+                <a href="assets/report.html" target="_blank" rel="noreferrer">Pilot report</a>
+              </p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="panel scale" aria-labelledby="scale-title">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Planning from pilot variance, not guesses</p>
+              <h3 id="scale-title">How many roots the claim needs</h3>
+            </div>
+            <p class="panel-aside">A power analysis comes before any between-ecosystem claim. The pipeline already consumes a roots config; <a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline/blob/master/config/pilot-2026-12.json" target="_blank" rel="noreferrer">only the sampler changes</a>.</p>
+          </div>
+          <dl class="scale-grid">
+            <div class="scale-stat">
+              <dt>~100</dt>
+              <dd>roots for &plusmn;10 points at design effect 1.0</dd>
+            </div>
+            <div class="scale-stat">
+              <dt>385</dt>
+              <dd>roots for &plusmn;5 points at design effect 1.0</dd>
+            </div>
+            <div class="scale-stat">
+              <dt>~700</dt>
+              <dd>roots if clustering reaches a design effect of 2.0</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Availability -->
+    <section class="section section--tint" id="availability" aria-labelledby="availability-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Section four</p>
+          <h2 id="availability-title"><span class="sec-num">4.</span> Availability, Commitment &amp; What Comes After</h2>
+        </header>
+
+        <div class="letter">
+          <span class="letter-tag">From the letter</span>
+          <p>I can commit full time, 40 hours per week, from 18 January to 9 April 2027. I am in IST (UTC+5:30), which overlaps the European workday; my semester exams fall in June, after the term. I intend to stay: maintaining the pipeline, reviewing contributions, keeping the website current, writing worked examples and onboarding notes, and presenting results back to the working group. The website and the pilot are the start of that contribution, not an application artifact.</p>
+        </div>
+
+        <div class="notes-head">
+          <span>Margin notes</span>
+          <span class="notes-head__hint">The commitments, at a glance</span>
+        </div>
+
+        <dl class="fact-grid">
+          <div class="fact">
+            <dt>40 hours / week</dt>
+            <dd>Full time for the whole term</dd>
+          </div>
+          <div class="fact">
+            <dt>18 Jan &ndash; 9 Apr 2027</dt>
+            <dd>Twelve weeks, matching the LFX term</dd>
+          </div>
+          <div class="fact">
+            <dt>IST (UTC+5:30)</dt>
+            <dd>Overlaps the European workday</dd>
+          </div>
+          <div class="fact">
+            <dt>Exams in June</dt>
+            <dd>Semester exams fall after the term</dd>
+          </div>
+        </dl>
+
+        <article class="panel stay" aria-labelledby="stay-title">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">After the term</p>
+              <h3 id="stay-title">I intend to stay</h3>
+            </div>
+            <p class="panel-aside">&ldquo;The website and the pilot are the start of that contribution, not an application artifact.&rdquo;</p>
+          </div>
+          <ul class="stay-list">
+            <li>
+              <span class="stay-num" aria-hidden="true">01</span>
+              <div>
+                <h4>Maintain the pipeline</h4>
+                <p>Keep <code>bearpipe</code> running as the data sources and the working group's questions evolve.</p>
+              </div>
+            </li>
+            <li>
+              <span class="stay-num" aria-hidden="true">02</span>
+              <div>
+                <h4>Review contributions</h4>
+                <p>Help other contributors land changes with the same care the prototype's tests and docs received.</p>
+              </div>
+            </li>
+            <li>
+              <span class="stay-num" aria-hidden="true">03</span>
+              <div>
+                <h4>Keep the website current</h4>
+                <p>See <a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">ossf/wg-bear#90</a> through review and keep the public face of the group up to date.</p>
+              </div>
+            </li>
+            <li>
+              <span class="stay-num" aria-hidden="true">04</span>
+              <div>
+                <h4>Write worked examples and onboarding notes</h4>
+                <p>Make it easier for a newcomer to run the pipeline, read a result, and join the work.</p>
+              </div>
+            </li>
+            <li>
+              <span class="stay-num" aria-hidden="true">05</span>
+              <div>
+                <h4>Present results to the working group</h4>
+                <p>Bring the findings back to the people who can act on them, in public.</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <div class="signoff">
+          <div class="signoff-letter">
+            <p class="letter-tag">From the letter</p>
+            <p>Thank you for considering my application.</p>
+            <p>Sincerely,<br><span class="signoff-name">Arnav Sharma</span></p>
+          </div>
+          <div class="signoff-actions">
+            <a class="btn" href="mailto:2006arnavsharma@gmail.com">Email Arnav</a>
+            <a class="btn btn-ghost" href="https://github.com/arnavsharma990" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn btn-ghost" href="https://linkedin.com/in/arnavsharma990" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn btn-ghost" href="assets/bear-application.pdf" target="_blank" rel="noreferrer">Original PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <div class="footer-mark">
+          <img src="assets/bear-head.png" alt="" width="512" height="512">
+          <span class="footer-title">Belonging, Empowerment, Allyship, Representation.</span>
+        </div>
+        <p>The BEAR Working Group is a Technical Initiative of the <a href="https://openssf.org" target="_blank" rel="noreferrer">Open Source Security Foundation</a> &mdash; &ldquo;everyone deserves a fair chance to be part of the cybersecurity team.&rdquo;</p>
+      </div>
+
+      <nav class="footer-col" aria-label="This application">
+        <h2>This application</h2>
+        <ul>
+          <li><a href="assets/bear-application.pdf" target="_blank" rel="noreferrer">Original PDF</a></li>
+          <li><a href="https://github.com/arnavsharma990/bear-application" target="_blank" rel="noreferrer">Site source</a></li>
+          <li><a href="https://github.com/arnavsharma990/bear-inherited-risk-pipeline" target="_blank" rel="noreferrer">Prototype repository</a></li>
+          <li><a href="https://github.com/ossf/wg-bear/pull/90" target="_blank" rel="noreferrer">BEAR site PR #90</a></li>
+          <li><a href="https://drive.google.com/file/d/10prhYvUBSLWLsYCV8reVkiflQaU5cwTk/view" target="_blank" rel="noreferrer">Walkthrough video</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="The working group">
+        <h2>The working group</h2>
+        <ul>
+          <li><a href="https://github.com/ossf/wg-bear" target="_blank" rel="noreferrer">ossf/wg-bear</a></li>
+          <li><a href="https://github.com/ossf/wg-bear/blob/main/CHARTER.md" target="_blank" rel="noreferrer">Charter</a></li>
+          <li><a href="https://github.com/ossf/wg-bear/blob/main/Roadmap.md" target="_blank" rel="noreferrer">Roadmap</a></li>
+          <li><a href="https://lfx.linuxfoundation.org/tools/mentorship/" target="_blank" rel="noreferrer">LFX Mentorship</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>Application for BEAR: Measuring Inherited Supply Chain Risk &middot; LFX Mentorship, Winter 2027</p>
+      <p>Prepared by Arnav Sharma. The web page and the PDF carry the same letter. <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
